@@ -2,6 +2,8 @@
 
 # 👋 Buenas twin soy `corderoooooo` A.K.A la jodida goat
 
+Este perfil solo sube pura grasa mas te vale dejar tu estrellita
+
 ### 🛡️ Analista de Ciberseguridad — Nivel 1 · Blue Team / SOC Tier 1
 
 📍 España
