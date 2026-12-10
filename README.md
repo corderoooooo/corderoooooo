@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Buenas twin soy `corderoooooo`
+# 👋 Buenas twin soy `corderoooooo` AKA lajodidacabra
 
 ### 🛡️ Analista de Ciberseguridad — Nivel 1 · Blue Team / SOC Tier 1
 
